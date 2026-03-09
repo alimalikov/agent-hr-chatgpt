@@ -1,0 +1,41 @@
+case_id,employee_type,department,country,role_family,requested_apps,request_created_at,manager_approved_at,security_approved_at,provisioning_completed_at,sla_breached,rework_count,blocker_reason,missing_fields_count,access_risk_level,final_status
+OB-1001,FTE,Engineering,US,Software Engineer,"Azure DevOps, GitHub, Jira",2025-12-02 09:00,2025-12-02 14:30,2025-12-03 10:00,2025-12-04 11:00,False,0,,0,low,completed
+OB-1002,FTE,Engineering,US,Data Engineer,"Azure DevOps, Databricks, Snowflake",2025-12-03 08:00,2025-12-03 16:00,2025-12-05 09:00,2025-12-06 14:00,False,0,,0,medium,completed
+OB-1003,Contractor,Finance,UK,Financial Analyst,"SAP, Power BI, SharePoint",2025-12-04 10:00,2025-12-06 11:00,2025-12-09 09:00,2025-12-12 16:00,True,1,Manager approval delayed,0,medium,completed
+OB-1004,FTE,HR,Germany,HR Business Partner,"Workday, ServiceNow, Teams",2025-12-05 08:30,2025-12-05 12:00,2025-12-06 10:00,2025-12-07 09:00,False,0,,0,low,completed
+OB-1005,Contractor,Engineering,India,QA Engineer,"Azure DevOps, Selenium Grid, Jira",2025-12-05 09:00,2025-12-08 14:00,2025-12-10 11:00,,True,2,Security review backlog,1,medium,in_progress
+OB-1006,FTE,Sales,US,Account Executive,"Salesforce, Outreach, LinkedIn Sales Nav",2025-12-06 08:00,2025-12-06 10:00,2025-12-06 15:00,2025-12-07 10:00,False,0,,0,low,completed
+OB-1007,FTE,Engineering,US,Cloud Architect,"AWS Console, Azure Portal, Terraform Cloud",2025-12-06 11:00,2025-12-07 09:00,2025-12-09 14:00,2025-12-11 10:00,False,0,,0,high,completed
+OB-1008,Contractor,Marketing,UK,Marketing Analyst,"HubSpot, Google Analytics, Tableau",2025-12-07 09:00,2025-12-10 09:00,2025-12-12 09:00,,True,1,Missing cost center approval,2,low,blocked
+OB-1009,FTE,Legal,Germany,Legal Counsel,"iManage, DocuSign, SharePoint",2025-12-08 08:00,2025-12-08 11:00,2025-12-09 10:00,2025-12-10 09:00,False,0,,0,medium,completed
+OB-1010,FTE,Engineering,India,DevOps Engineer,"Azure DevOps, Kubernetes, Vault",2025-12-08 10:00,2025-12-09 11:00,2025-12-11 16:00,2025-12-13 10:00,True,0,Security review backlog,0,high,completed
+OB-1011,Contractor,Finance,US,Accounts Payable,"SAP, Concur, SharePoint",2025-12-09 08:30,2025-12-12 09:00,2025-12-14 14:00,,True,2,Manager approval delayed,1,medium,in_progress
+OB-1012,FTE,Engineering,UK,Software Engineer,"GitHub, Jira, Confluence",2025-12-09 09:00,2025-12-09 14:00,2025-12-10 10:00,2025-12-11 09:00,False,0,,0,low,completed
+OB-1013,FTE,HR,US,Recruiter,"Workday, LinkedIn Recruiter, Teams",2025-12-10 08:00,2025-12-10 10:30,2025-12-10 15:00,2025-12-11 11:00,False,0,,0,low,completed
+OB-1014,Contractor,Engineering,Germany,Data Scientist,"Databricks, SageMaker, Jupyter Hub",2025-12-10 09:00,2025-12-12 09:00,2025-12-15 09:00,,True,1,Country-specific DPA review,2,high,blocked
+OB-1015,FTE,Sales,India,Sales Operations,"Salesforce, Clari, Google Sheets",2025-12-11 08:00,2025-12-11 11:00,2025-12-11 16:00,2025-12-12 09:00,False,0,,0,low,completed
+OB-1016,FTE,Engineering,US,Platform Engineer,"AWS Console, Terraform, GitHub",2025-12-11 10:00,2025-12-12 08:00,2025-12-13 09:00,2025-12-14 14:00,False,0,,0,high,completed
+OB-1017,Contractor,Operations,UK,Supply Chain Analyst,"SAP, Tableau, Power BI",2025-12-12 08:00,2025-12-15 10:00,2025-12-17 10:00,,True,1,Missing cost center approval,1,medium,in_progress
+OB-1018,FTE,Engineering,India,Mobile Developer,"Xcode Cloud, Firebase, Jira",2025-12-12 09:00,2025-12-12 14:00,2025-12-13 10:00,2025-12-14 11:00,False,0,,0,low,completed
+OB-1019,FTE,Finance,US,FP&A Manager,"SAP, Adaptive Insights, Power BI",2025-12-13 08:00,2025-12-13 11:00,2025-12-14 09:00,2025-12-15 10:00,False,0,,0,medium,completed
+OB-1020,Contractor,Engineering,Germany,Security Engineer,"Vault, CrowdStrike, Azure Sentinel",2025-12-13 10:00,2025-12-16 09:00,2025-12-19 14:00,,True,2,Country-specific DPA review,1,critical,blocked
+OB-1021,FTE,Marketing,US,Content Strategist,"HubSpot, WordPress, Canva",2025-12-14 08:00,2025-12-14 12:00,2025-12-15 09:00,2025-12-15 16:00,False,0,,0,low,completed
+OB-1022,FTE,Engineering,UK,Backend Developer,"GitHub, AWS Console, Datadog",2025-12-15 09:00,2025-12-15 14:00,2025-12-16 11:00,2025-12-17 10:00,False,0,,0,medium,completed
+OB-1023,Contractor,HR,India,Payroll Specialist,"Workday, ADP, ServiceNow",2025-12-15 10:00,2025-12-18 09:00,2025-12-20 11:00,,True,1,Manager approval delayed,2,medium,in_progress
+OB-1024,FTE,Legal,UK,Compliance Officer,"iManage, OneTrust, SharePoint",2025-12-16 08:00,2025-12-16 11:00,2025-12-17 10:00,2025-12-18 09:00,False,0,,0,high,completed
+OB-1025,FTE,Engineering,US,ML Engineer,"SageMaker, Databricks, GitHub",2025-12-16 09:00,2025-12-16 15:00,2025-12-18 14:00,2025-12-19 11:00,False,0,,0,high,completed
+OB-1026,Contractor,Sales,Germany,Sales Engineer,"Salesforce, Demo Env, Azure Portal",2025-12-17 08:00,2025-12-19 10:00,2025-12-22 09:00,,True,1,Security review backlog,0,medium,in_progress
+OB-1027,FTE,Operations,US,Facilities Manager,"ServiceNow, Concur, Teams",2025-12-17 10:00,2025-12-17 14:00,2025-12-18 10:00,2025-12-19 09:00,False,0,,0,low,completed
+OB-1028,FTE,Engineering,India,Frontend Developer,"GitHub, Figma, Jira",2025-12-18 08:00,2025-12-18 12:00,2025-12-19 09:00,2025-12-20 10:00,False,0,,0,low,completed
+OB-1029,Contractor,Finance,UK,External Auditor,"SAP (read-only), SharePoint, Power BI",2025-12-18 09:00,2025-12-20 09:00,2025-12-23 14:00,,True,2,Missing cost center approval,1,high,blocked
+OB-1030,FTE,Engineering,Germany,Site Reliability Eng,"Kubernetes, PagerDuty, Grafana",2025-12-19 08:00,2025-12-19 14:00,2025-12-22 10:00,2025-12-23 09:00,True,0,Security review backlog,0,high,completed
+OB-1031,FTE,HR,US,L&D Specialist,"Workday, Cornerstone, Teams",2025-12-19 10:00,2025-12-19 13:00,2025-12-20 09:00,2025-12-20 15:00,False,0,,0,low,completed
+OB-1032,Contractor,Engineering,UK,Test Automation Eng,"Azure DevOps, Selenium Grid, Jira",2025-12-20 08:00,2025-12-23 10:00,2025-12-27 14:00,,True,1,Manager approval delayed,1,medium,in_progress
+OB-1033,FTE,Sales,India,Pre-Sales Consultant,"Salesforce, Azure Portal, Demo Env",2025-12-20 09:00,2025-12-20 14:00,2025-12-22 09:00,2025-12-23 10:00,False,0,,0,medium,completed
+OB-1034,FTE,Engineering,US,Product Manager,"Jira, Confluence, Amplitude",2025-12-21 08:00,2025-12-21 11:00,2025-12-22 09:00,2025-12-22 16:00,False,0,,0,low,completed
+OB-1035,Contractor,Marketing,Germany,Event Coordinator,"HubSpot, Eventbrite, SharePoint",2025-12-22 08:00,2025-12-24 10:00,2025-12-29 09:00,,True,1,Country-specific DPA review,2,low,blocked
+OB-1036,FTE,Finance,UK,Treasury Analyst,"SAP, Bloomberg Terminal, Power BI",2025-12-22 09:00,2025-12-22 14:00,2025-12-23 10:00,2025-12-24 09:00,False,0,,0,medium,completed
+OB-1037,FTE,Engineering,India,Data Analyst,"Power BI, Snowflake, Python Hub",2025-12-23 08:00,2025-12-23 12:00,2025-12-24 09:00,2025-12-26 10:00,False,0,,0,low,completed
+OB-1038,Contractor,Operations,US,Logistics Coordinator,"SAP, ServiceNow, Teams",2025-12-23 10:00,2025-12-26 09:00,2025-12-29 11:00,,True,2,Missing cost center approval,1,medium,in_progress
+OB-1039,FTE,Legal,Germany,IP Counsel,"iManage, DocuSign, OneTrust",2025-12-24 08:00,2025-12-24 11:00,2025-12-27 14:00,2025-12-29 09:00,True,0,Security review backlog,0,medium,completed
+OB-1040,FTE,Engineering,US,Staff Engineer,"GitHub, AWS Console, Vault, Kubernetes",2025-12-26 09:00,2025-12-26 14:00,2025-12-29 10:00,2025-12-30 11:00,False,0,,0,critical,completed

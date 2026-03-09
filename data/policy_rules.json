@@ -1,0 +1,93 @@
+{
+  "mandatory_fields": [
+    "employee_type",
+    "department",
+    "country",
+    "role_family",
+    "requested_apps",
+    "cost_center",
+    "manager_email",
+    "start_date"
+  ],
+  "standard_access_bundles_by_role": {
+    "Software Engineer": ["Azure DevOps", "GitHub", "Jira", "Confluence"],
+    "Data Engineer": ["Azure DevOps", "Databricks", "Snowflake", "Jira"],
+    "Data Scientist": ["Databricks", "SageMaker", "Jupyter Hub", "GitHub"],
+    "QA Engineer": ["Azure DevOps", "Selenium Grid", "Jira"],
+    "DevOps Engineer": ["Azure DevOps", "Kubernetes", "Vault", "Terraform"],
+    "Cloud Architect": ["AWS Console", "Azure Portal", "Terraform Cloud"],
+    "Platform Engineer": ["AWS Console", "Terraform", "GitHub", "Kubernetes"],
+    "Security Engineer": ["Vault", "CrowdStrike", "Azure Sentinel"],
+    "ML Engineer": ["SageMaker", "Databricks", "GitHub"],
+    "Backend Developer": ["GitHub", "AWS Console", "Datadog"],
+    "Frontend Developer": ["GitHub", "Figma", "Jira"],
+    "Mobile Developer": ["Xcode Cloud", "Firebase", "Jira"],
+    "Site Reliability Eng": ["Kubernetes", "PagerDuty", "Grafana"],
+    "Test Automation Eng": ["Azure DevOps", "Selenium Grid", "Jira"],
+    "Product Manager": ["Jira", "Confluence", "Amplitude"],
+    "Staff Engineer": ["GitHub", "AWS Console", "Vault", "Kubernetes"],
+    "Financial Analyst": ["SAP", "Power BI", "SharePoint"],
+    "FP&A Manager": ["SAP", "Adaptive Insights", "Power BI"],
+    "Accounts Payable": ["SAP", "Concur", "SharePoint"],
+    "Treasury Analyst": ["SAP", "Bloomberg Terminal", "Power BI"],
+    "External Auditor": ["SAP (read-only)", "SharePoint", "Power BI"],
+    "HR Business Partner": ["Workday", "ServiceNow", "Teams"],
+    "Recruiter": ["Workday", "LinkedIn Recruiter", "Teams"],
+    "L&D Specialist": ["Workday", "Cornerstone", "Teams"],
+    "Payroll Specialist": ["Workday", "ADP", "ServiceNow"],
+    "Account Executive": ["Salesforce", "Outreach", "LinkedIn Sales Nav"],
+    "Sales Operations": ["Salesforce", "Clari", "Google Sheets"],
+    "Sales Engineer": ["Salesforce", "Demo Env", "Azure Portal"],
+    "Pre-Sales Consultant": ["Salesforce", "Azure Portal", "Demo Env"],
+    "Legal Counsel": ["iManage", "DocuSign", "SharePoint"],
+    "Compliance Officer": ["iManage", "OneTrust", "SharePoint"],
+    "IP Counsel": ["iManage", "DocuSign", "OneTrust"],
+    "Marketing Analyst": ["HubSpot", "Google Analytics", "Tableau"],
+    "Content Strategist": ["HubSpot", "WordPress", "Canva"],
+    "Event Coordinator": ["HubSpot", "Eventbrite", "SharePoint"],
+    "Data Analyst": ["Power BI", "Snowflake", "Python Hub"],
+    "Supply Chain Analyst": ["SAP", "Tableau", "Power BI"],
+    "Facilities Manager": ["ServiceNow", "Concur", "Teams"],
+    "Logistics Coordinator": ["SAP", "ServiceNow", "Teams"]
+  },
+  "approval_rules_by_risk_level": {
+    "low": {
+      "required_approvals": ["manager"],
+      "max_sla_hours": 48
+    },
+    "medium": {
+      "required_approvals": ["manager", "security_team"],
+      "max_sla_hours": 72
+    },
+    "high": {
+      "required_approvals": ["manager", "security_team", "ciso_delegate"],
+      "max_sla_hours": 96
+    },
+    "critical": {
+      "required_approvals": ["manager", "security_team", "ciso_delegate", "vp_engineering"],
+      "max_sla_hours": 120
+    }
+  },
+  "country_specific_exceptions": {
+    "Germany": {
+      "additional_review": "Works Council (Betriebsrat) notification required for monitoring-capable tools",
+      "dpa_required": true,
+      "max_contractor_access_days": 180
+    },
+    "UK": {
+      "additional_review": "GDPR DPO sign-off for tools processing EU personal data",
+      "dpa_required": true,
+      "max_contractor_access_days": 365
+    },
+    "India": {
+      "additional_review": "Data localization check for financial and HR data",
+      "dpa_required": false,
+      "max_contractor_access_days": 365
+    },
+    "US": {
+      "additional_review": null,
+      "dpa_required": false,
+      "max_contractor_access_days": 730
+    }
+  }
+}

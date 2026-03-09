@@ -1,0 +1,6 @@
+# Ensure .env with secrets is never committed
+.env
+__pycache__/
+*.pyc
+data/audit_log.db
+.venv/
